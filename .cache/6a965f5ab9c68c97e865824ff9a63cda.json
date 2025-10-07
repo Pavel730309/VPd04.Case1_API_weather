@@ -1,0 +1,48 @@
+{
+  "_cached_at": 1759844355.8046849,
+  "payload": {
+    "coord": {
+      "lon": 56.2502,
+      "lat": 58.0105
+    },
+    "weather": [
+      {
+        "id": 800,
+        "main": "Clear",
+        "description": "ясно",
+        "icon": "01n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 12.83,
+      "feels_like": 11.4,
+      "temp_min": 12.83,
+      "temp_max": 12.83,
+      "pressure": 1028,
+      "humidity": 47,
+      "sea_level": 1028,
+      "grnd_level": 1010
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 2,
+      "deg": 100
+    },
+    "clouds": {
+      "all": 0
+    },
+    "dt": 1759844355,
+    "sys": {
+      "type": 1,
+      "id": 8984,
+      "country": "RU",
+      "sunrise": 1759804312,
+      "sunset": 1759844014
+    },
+    "timezone": 18000,
+    "id": 511196,
+    "name": "Пермь",
+    "cod": 200
+  }
+}
